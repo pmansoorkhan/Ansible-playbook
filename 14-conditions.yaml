@@ -18,5 +18,5 @@
 
   - name: print the IP address
     ansible.builtin.debug:
-      msg: "IP address of the server is: '{{ipv4_addresses}}'"
+      msg: IP address 
     when: ansible_facts_all_ipv4_addresses
