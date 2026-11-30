@@ -6,3 +6,16 @@
     ansible.builtin.debug:
       msg: "{{ansible_facts}}"
       
+  - name: check whether OS  is RedHat or not
+    ansible.builtin.debug:
+      msg: "YES, Package Manager is REDHAT"
+    when: ansible_facts.os_family =="RedHat" 
+
+  - name: check whther it is from Debian family
+    ansible.builtin.debug:
+      msg: "YES, it is from debian family os"
+    when: ansible_facts.os_family == "Debian"
+
+  - name: print the IP address
+    ansible.builtin.debug:
+      msg: "Ip address of the server is: '{{ansible_facts_all_ipv4_addresses}}'"
