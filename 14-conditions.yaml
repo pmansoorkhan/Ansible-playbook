@@ -18,5 +18,5 @@
 
   - name: print the IP address
     ansible.builtin.debug:
-      msg: IP address 
-    when: "hostvars[inventory_hostname]['ansible_default_ipv4']['address']"
+      msg: "Ip of the server is: {{ ansible_default_ipv4.address }}" 
+    when: "ansible_default_ipv4.address is defined"
