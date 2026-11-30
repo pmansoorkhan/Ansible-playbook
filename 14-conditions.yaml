@@ -19,4 +19,4 @@
   - name: print the IP address
     ansible.builtin.debug:
       msg: IP address 
-    when: 'ansible_facts_all_ipv4_addresses:[]'
+    when: "hostvars[inventory_hostname]['ansible_default_ipv4']['address']"
