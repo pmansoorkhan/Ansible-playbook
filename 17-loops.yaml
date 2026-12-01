@@ -6,7 +6,7 @@
   tasks:
   - name: Install packages on the server
     ansible.builtin.package:
-      name: {{item}}
+      name: "{{item}}"
       state: present
       enabled: yes
     loop:
