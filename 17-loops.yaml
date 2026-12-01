@@ -14,5 +14,4 @@
     - mysql
     - nginx
     - zip
-    - http
     - docker
