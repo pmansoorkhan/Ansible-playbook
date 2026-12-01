@@ -6,11 +6,9 @@
   tasks:
   - name: print names
     ansible.builtin.debug:
-      msg: " Hello {{item}}, Welcome to Ansible class"
+      msg: " Hello {{item}}, Welcome to Ansible class" # item is the default keyword of ansible 
     loop:
     - 'MANSOR KHAN'
     - MAHABOOBUNNISA
     - 'MEHRAN KHAN'
     - MEHREEN
-
-    
