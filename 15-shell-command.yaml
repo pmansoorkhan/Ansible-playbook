@@ -1,0 +1,11 @@
+- name: Shell vs Command Module
+  hosts: local
+  connection: local
+  tasks: 
+  - name: Command module test
+    ansible.builtin.command: "cat /etc/passwd | grep root"
+    register: Users_output 
+
+  - name: Print the output
+    ansible.builtin.debug:
+      msg: "{{Users_output}}" 
