@@ -9,8 +9,8 @@
     ansible.builtin.package:
       name: "{{item.name}}"
       state: "{{item.state}}"
-    loop:
-    -  {name: "mysql" , state: "absent"}
+    loop: # list of maps 
+    -  {name: "mysql" , state: "absent"} # each one is map/dictonary
     -  {name: "nginx", state: "absent"}
     -  {name: "docker", state: "absent"}
     -  {name: "zip",   state: "absent"}
