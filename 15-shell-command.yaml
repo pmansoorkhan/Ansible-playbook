@@ -2,19 +2,19 @@
   hosts: local
   connection: local
   tasks: 
-  - name: Command module test
-    ansible.builtin.command: cat /etc/passwd | grep root
-    register: Users_output 
+  # - name: Command module test
+  #   ansible.builtin.command: cat /etc/passwd | grep root
+  #   register: Users_output 
 
-  - name: Print the users output
-    ansible.builtin.debug:
-      msg: "{{Users_output}}"   
-
-
-  # - name: Shell module test
-  #   ansible.builtin.shell: cat /etc/passwd | grep root
-  #   register: Output 
-
-  # - name: Print the output
+  # - name: Print the users output
   #   ansible.builtin.debug:
-  #     msg: "{{Output}}" 
+  #     msg: "{{Users_output}}"   
+
+
+  - name: Shell module test
+    ansible.builtin.shell: cat /etc/passwd | grep root
+    register: Output 
+
+  - name: Print the output
+    ansible.builtin.debug:
+      msg: "{{Output}}" 
