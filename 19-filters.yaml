@@ -5,4 +5,4 @@
   tasks:
   - name: greetings
     ansible.builtin.debug:
-      msg: "Hello Mansoor, {{'GREETING'}}"
+      msg: "Hello Mansoor, {{ 'GREETING' }}"
