@@ -8,9 +8,9 @@
     ansible.builtin.debug:
       msg: " Hello {{item}}, Welcome to Ansible class"
     loop:
-    - MANSOR
+    - 'MANSOR KHAN'
     - MAHABOOBUNNISA
-    - MEHRAN
+    - 'MEHRAN KHAN'
     - MEHREEN
 
     
