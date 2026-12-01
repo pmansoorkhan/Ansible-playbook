@@ -1,0 +1,15 @@
+- name: Installing packages
+  hosts: local
+  connection: local
+
+
+  tasks:
+  - name: Installing  and removing packages on my server
+    ansible.builtin.package:
+      name: "{{item.name}}"
+      state: "{{item.state}}"
+    loop:
+    -  {name: "mysql" , state: "absent"}
+    -  {name: "nginx", state: "absent"}
+    -  {name: "docker", state: "absent"}
+    -  {name: "zip",   state: "absent"}
