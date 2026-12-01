@@ -1,0 +1,16 @@
+- name: Demo on loops
+  hosts: local
+  connection: local
+
+
+  tasks:
+  - name: print names
+    ansible.builtin.debug:
+      msg: " Hello {{item}}, Welcome to Ansible class"
+    loop:
+    - MANSOR
+    - MAHABOOBUNNISA
+    - MEHRAN
+    - MEHREEN
+
+    
