@@ -4,17 +4,17 @@
   tasks: 
   - name: Command module test
     ansible.builtin.command: cat /etc/passwd | grep root
-    register1: Users_output 
+    register: Users_output 
 
   - name: Print the users output
     ansible.builtin.debug:
       msg: "{{Users_output}}"   
 
 
-  - name: Shell module test
-    ansible.builtin.shell: cat /etc/passwd | grep root
-    register2: Output 
+  # - name: Shell module test
+  #   ansible.builtin.shell: cat /etc/passwd | grep root
+  #   register: Output 
 
-  - name: Print the output
-    ansible.builtin.debug:
-      msg: "{{Output}}" 
+  # - name: Print the output
+  #   ansible.builtin.debug:
+  #     msg: "{{Output}}" 
