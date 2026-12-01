@@ -1,6 +1,7 @@
 - name: Installing Packages
   hosts: local
   connection: local
+  become: yes
 
 
   tasks:
