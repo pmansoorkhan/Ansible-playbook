@@ -9,7 +9,6 @@
     ansible.builtin.debug:
       msg: "Hello Mansoor, {{ GREETING | default ('Good Morning')  }} Welcome to Ansible class" # here we are using the filter upper to convert the string into uppercase
      
-  tasks:
   - name: convert the string into list # we are converting the string variable into list usig the split filter
     ansible.builtin.debug:
       msg: "{{topic | split(',')}}" # as , is the separator in the string variable we are using it in the split filter to convert the string into list
