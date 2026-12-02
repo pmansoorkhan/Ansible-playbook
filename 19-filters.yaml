@@ -6,4 +6,4 @@
   - name: greetings
     ansible.builtin.debug:
       msg: "Hello Mansoor, {{ GREETING | default ('Good Morning')  }} Welcome to Ansible class" # here we are using the filter upper to convert the string into uppercase
-      msg: "Hello Mansoor, {{ GREETING | upper }}" # here we are using the filter upper to convert the string into uppercase
+      msg: 'Hi manoor khan, {{ var1 | default ("Good Morning") }} Welcome to Ansible class' # here we are using the filter default to set the default value if the variable is not defined.
