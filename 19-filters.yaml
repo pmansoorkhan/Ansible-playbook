@@ -8,6 +8,12 @@
       topic: ansible
       duration: 2 months
       mode: online
+    
+    tagsList:
+      name: mehran khan
+      topic: ansible with docker
+      duration: 4 months
+      mode: online & offline
 
   tasks:
   - name: greeting
@@ -21,3 +27,7 @@
   - name: convert the list into string
     ansible.builtin.debug:
      msg: "{{tags | dict2items}}"
+
+  - name: convert the taglist to string
+    ansible.builtin.debug:
+      msg: "{{tagsList | dict2items}}" 
