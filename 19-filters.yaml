@@ -9,7 +9,7 @@
       duration: 2 months
       mode: online
     
-    tagsmap:
+    tagsmap: # map we need to covert ibto list 
       name: mehran khan
       topic: ansible with docker
       duration: 4 months
@@ -50,7 +50,7 @@
     ansible.builtin.debug:
      msg: "{{tags | dict2items}}"
 
-  - name: convert the tag  to map/dictionary
+  - name: convert the map to list
     ansible.builtin.debug:
       msg: "{{tagsmap | dict2items}}" 
 
