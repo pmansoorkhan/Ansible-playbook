@@ -5,7 +5,7 @@
     topic: Linux,shell,ansible,python,docker  # string variable
 
   tasks:
-  - name: greetings
+  - name: greeting
     ansible.builtin.debug:
       msg: "Hello Mansoor, {{ GREETING | default ('Good Morning')  }} Welcome to Ansible class" # here we are using the filter upper to convert the string into uppercase
      
