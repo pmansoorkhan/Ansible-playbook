@@ -5,4 +5,4 @@
   tasks:
   - name: greetings
     ansible.builtin.debug:
-      msg: "Hello Mansoor, {{ 'GREETING' | upper }} Welcome to Ansible class" # here we are using the filter upper to convert the string into uppercase
+      msg: "Hello Mansoor, {{ GREETING | default ('Good Morning')  }} Welcome to Ansible class" # here we are using the filter upper to convert the string into uppercase
