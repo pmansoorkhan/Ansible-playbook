@@ -16,7 +16,7 @@
       mode: online & offline
 
     tagslist: # list of map(each one as string)
-    [
+      [
         {
             "key": "name",
             "value": "mehreen patan"
@@ -33,7 +33,7 @@
             "key": "mode",
             "value": "classroom"
         }
-    ]
+      ]
 
 
 
