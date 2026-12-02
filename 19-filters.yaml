@@ -1,10 +1,16 @@
 - name: Demo on Filters
   hosts: local
   connection: local
+  vars:
+    topic: Linux,shell,ansible,python,docker
 
   tasks:
   - name: greetings
     ansible.builtin.debug:
       msg: "Hello Mansoor, {{ GREETING | default ('Good Morning')  }} Welcome to Ansible class" # here we are using the filter upper to convert the string into uppercase
      
-  
+  tasks:
+  - name: convert the string into list
+    ansible.builtin.debug:
+      msg: "{{topic | split(',')}}"
+      
