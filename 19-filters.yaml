@@ -3,6 +3,11 @@
   connection: local
   vars:
     topic: Linux,shell,ansible,python,docker  # string variable
+    tags:
+      name: mansoor khan
+      topic: ansible
+      duration: 2 months
+      mode: online
 
   tasks:
   - name: greeting
@@ -12,3 +17,7 @@
   - name: convert the string into list # we are converting the string variable into list usig the split filter
     ansible.builtin.debug:
       msg: "{{topic | split(',')}}" # as , is the separator in the string variable we are using it in the split filter to convert the string into list
+  
+  - name: convert the list into string
+    ansible.builtin.debug:
+     msg: {{ tags | dict2items }}
