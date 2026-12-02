@@ -9,7 +9,7 @@
       duration: 2 months
       mode: online
     
-    tagsList:
+    tagsmap:
       name: mehran khan
       topic: ansible with docker
       duration: 4 months
@@ -28,6 +28,6 @@
     ansible.builtin.debug:
      msg: "{{tags | dict2items}}"
 
-  - name: convert the taglist to string
+  - name: convert the taglist to map/dictionary
     ansible.builtin.debug:
-      msg: "{{tagsList | dict2items}}" 
+      msg: "{{tagsmap | dict2items}}" 
