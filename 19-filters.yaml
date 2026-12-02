@@ -15,6 +15,28 @@
       duration: 4 months
       mode: online & offline
 
+    tagslist: # list of map(each one as string)
+    [
+        {
+            "key": "name",
+            "value": "mehreen patan"
+        },
+        {
+            "key": "topic",
+            "value": "ansible with devops"
+        },
+        {
+            "key": "duration",
+            "value": "5 months"
+        },
+        {
+            "key": "mode",
+            "value": "classroom"
+        }
+    ]
+
+
+
   tasks:
   - name: greeting
     ansible.builtin.debug:
@@ -28,6 +50,10 @@
     ansible.builtin.debug:
      msg: "{{tags | dict2items}}"
 
-  - name: convert the taglist to map/dictionary
+  - name: convert the tag  to map/dictionary
     ansible.builtin.debug:
       msg: "{{tagsmap | dict2items}}" 
+
+  - name: convert the list into map
+    ansible.builtin.debug:
+      msg: "{{tagslist | items2dict}}"
