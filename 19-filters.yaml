@@ -2,7 +2,7 @@
   hosts: local
   connection: local
   vars:
-    topic: Linux,shell,ansible,python,docker
+    topic: Linux,shell,ansible,python,docker  # string variable
 
   tasks:
   - name: greetings
@@ -10,7 +10,6 @@
       msg: "Hello Mansoor, {{ GREETING | default ('Good Morning')  }} Welcome to Ansible class" # here we are using the filter upper to convert the string into uppercase
      
   tasks:
-  - name: convert the string into list
+  - name: convert the string into list # we are converting the string variable into list usig the split filter
     ansible.builtin.debug:
-      msg: "{{topic | split(',')}}"
-      
+      msg: "{{topic | split(',')}}" # as , is the separator in the string variable we are using it in the split filter to convert the string into list
