@@ -20,4 +20,4 @@
   
   - name: convert the list into string
     ansible.builtin.debug:
-     msg: {{ tags | dict2items }}
+     msg: {{ 'tags' | dict2items }}
