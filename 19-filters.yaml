@@ -3,7 +3,7 @@
   connection: local
   vars:
     topic: Linux,shell,ansible,python,docker  # string variable
-    tag:
+    tags:
       name: mansoor khan
       topic: ansible
       duration: 2 months
@@ -20,4 +20,4 @@
   
   - name: convert the list into string
     ansible.builtin.debug:
-     msg: "{{'tag | dict2items'}}"
+     msg: "{{tags | dict2items}}"
