@@ -57,3 +57,11 @@
   - name: convert the list into map
     ansible.builtin.debug:
       msg: "{{tagslist | items2dict}}"
+
+  - name: Read students yaml
+    ansible.builtin.set_fact: ## to pass a variable dynanically we are using the set_fact module##
+      students: "{{ Lookup('file', 'students.yaml') | from_yaml}}"
+
+  - name: print the students data
+    ansible.builtin.debug:
+      msg: "{{students}}"  
