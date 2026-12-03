@@ -1,6 +1,7 @@
 - name: Demo on Error Handling
   hosts: local
   connection: local
+  become: yes
 
   tasks:
   - name: check user exist or not
@@ -18,5 +19,5 @@
 
   - name: print the data after user creation
     ansible.builtin.debug:
-     msg: user created successfully {{usr_output}}
+     msg: user is  created {{usr_output}}
 
