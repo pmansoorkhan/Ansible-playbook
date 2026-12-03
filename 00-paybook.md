@@ -9,7 +9,7 @@
  register                       taking the output from any command executed and storing in it.
  dynamically pass variables     ansible.builtin.set_fact
  conditions                     when 
- loops                          loop -- item keyword
+ loops                          loop --> "item" keyword
  list starts with                -/ [
  dictonary/map  starts with       {
  
