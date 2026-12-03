@@ -1,0 +1,42 @@
+{
+    "msg": [
+        {
+            "addresses": [
+                {
+                    "city": "hyderabad",
+                    "flatNumber": 104,
+                    "street": "gandhi nagar",
+                    "type": "current"
+                },
+                {
+                    "city": "hyderabad",
+                    "flatNumber": 104,
+                    "street": "gandhi nagar",
+                    "type": "perm"
+                }
+            ],
+            "dob": "1999-01-01",
+            "mobileNumber": 1234567890,
+            "name": "mansoor khan"
+        },
+        {
+            "addresses": [
+                {
+                    "city": "hyderabad",
+                    "flatNumber": 104,
+                    "street": "gandhi nagar",
+                    "type": "current"
+                },
+                {
+                    "city": "hyderabad",
+                    "flatNumber": 104,
+                    "street": "gandhi nagar",
+                    "type": "perm"
+                }
+            ],
+            "dob": "1999-01-01",
+            "mobileNumber": 1234567890,
+            "name": "mehran khan"
+        }
+    ]
+}
