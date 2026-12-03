@@ -1,0 +1,12 @@
+## different modules and their use cases ##
+    use case                        module 
+ ping the server                ansible.builtin.ping 
+ print any data                 ansible.builtin.debug
+ package installation           ansible.builtin.package
+ any service related            ansible.builtin.service
+ shell module                   ansible.builtin.shell 
+ command module                 ansible.builtin.command
+ register                       taking the output from any command executed and storing in it.
+ dynamically pass variables     ansible.builtin.set_fact
+
+
