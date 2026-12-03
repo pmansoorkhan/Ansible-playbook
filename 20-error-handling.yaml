@@ -5,7 +5,7 @@
 
   tasks:
   - name: check user exist or not
-    ansible.builtin.command: id "mehran khan"
+    ansible.builtin.command: id "mehrankhan"
     register: usr_output
     ignore_errors: yes
 
@@ -14,7 +14,7 @@
      msg: "{{usr_output}}"
 
   - name: Create the user if not exist
-    ansible.builtin.command: useradd "mehran khan"
+    ansible.builtin.command: useradd "mehrankhan"
     when: usr_output.rc != 0
 
  
