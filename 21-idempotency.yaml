@@ -1,0 +1,14 @@
+- name: Check the idempotency of the playbook
+  hosts: local
+  connection: local
+  become: yes
+
+  tasks: 
+  - name: user creation
+    ansible.builtin.user:
+      name: mansoor
+      state: present
+      
+  - name: print the user information
+    ansible.builtin.debug:
+     msg: "{{name}}"
