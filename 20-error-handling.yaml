@@ -6,6 +6,7 @@
   - name: check user exist or not
     ansible.builtin.command: id mansoor
     register: usr_output
+    ignore_errors: yes
 
   - name: print the data
     ansible.builtin.debug:
