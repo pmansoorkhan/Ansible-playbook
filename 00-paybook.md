@@ -1,5 +1,6 @@
 ## different modules and their use cases ##
     use case                        module 
+ IP valid or not                ansible.utils.ipv4
  ping the server                ansible.builtin.ping 
  print any data                 ansible.builtin.debug
  package installation           ansible.builtin.package
