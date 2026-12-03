@@ -10,6 +10,7 @@
  dynamically pass variables     ansible.builtin.set_fact
  conditions                     when 
  loops                          loop --> "item" keyword
+ filters/funxtions              VAR_NAME | filter
  list starts with                -/ [
  dictonary/map  starts with       {
  
