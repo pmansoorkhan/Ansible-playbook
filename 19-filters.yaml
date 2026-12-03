@@ -3,7 +3,7 @@
   connection: local
   
   vars:
-    myIP: 192.168.278.285
+    myIP: 172.31.19.227 #192.168.278.285
     topic: Linux,shell,ansible,python,docker  # string variable
     tags:
       name: mansoor khan
