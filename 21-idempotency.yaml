@@ -1,4 +1,4 @@
-- name: Check the idempotency of the playbook
+- name: Check the idempotency of the playbook1
   hosts: local
   connection: local
   become: yes
@@ -12,3 +12,20 @@
   - name: print the user information
     ansible.builtin.debug:
      msg: "{{lookup('ansible.builtin.pipe', 'id mansoor') }}"
+
+
+
+- name: Check the idempotency of playbook2
+  hosts: local
+  connection: local
+  become: yes
+
+  tasks: 
+  - name: user creation
+    ansible.builtin.user:
+      name: mehrankhan
+      state: present
+
+  - name: print the user information
+    ansible.builtin.debug:
+     msg: "{{lookup('ansible.builtin.pipe', 'id mehrankhan') }}"     
