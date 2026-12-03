@@ -8,7 +8,7 @@
     ansible.builtin.user:
       name: mansoor
       state: present
-      
+
   - name: print the user information
     ansible.builtin.debug:
-     msg: "{{name}}"
+     msg: "{{lookup('ansible.builtin.pipe', 'id mansoor') }}"
