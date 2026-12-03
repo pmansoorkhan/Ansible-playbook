@@ -17,7 +17,7 @@
     ansible.builtin.command: useradd 'mansoorkhan'
     when: usr_output.rc != 0
 
-  - name: print the data after user creation
-    ansible.builtin.debug:
-     msg: user is  created {{usr_output}}
+  # - name: print the data after user creation
+  #   ansible.builtin.debug:
+  #    msg: user is  created {{usr_output}}
 
