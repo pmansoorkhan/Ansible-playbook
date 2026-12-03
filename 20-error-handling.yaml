@@ -1,0 +1,12 @@
+- name: Demo on Error Handling
+  hosts: local
+  connection: local
+
+  tasks:
+  - name: check user exist or not
+    ansible.builtin.command: id mansoor
+    register: result
+
+  - name: print the data
+    ansible.builtin.debug:
+     msg: "{{result}}"
