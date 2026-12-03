@@ -1,6 +1,7 @@
 - name: Demo on Filters
   hosts: local
   connection: local
+  myIP: 192.168.278.285
   vars:
     topic: Linux,shell,ansible,python,docker  # string variable
     tags:
@@ -65,3 +66,7 @@
   - name: print the students data
     ansible.builtin.debug:
       msg: "{{students}}"  
+
+  - name: print the IP address
+    ansible.builtin.debug:
+     msg: "My IP address is: {{myIP | ansible.utils.ipv4}}"    
