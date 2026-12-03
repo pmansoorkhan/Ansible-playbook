@@ -14,6 +14,9 @@
  filters/funxtions              VAR_NAME | filter
  list starts with                -/ [
  dictonary/map  starts with       {
+    
+
+ playbook is nothing but list of plays, we can write multiple plays in one playbook 
  
 
 
