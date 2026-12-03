@@ -5,8 +5,8 @@
   tasks:
   - name: check user exist or not
     ansible.builtin.command: id mansoor
-    register: result
+    register: usr_output
 
   - name: print the data
     ansible.builtin.debug:
-     msg: "{{result}}"
+     msg: "{{usr_output}}"
