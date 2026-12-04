@@ -8,6 +8,10 @@
  shell module                   ansible.builtin.shell 
  command module                 ansible.builtin.command
  user  related tasks            ansible.builtin.user
+ copy any data                  ansible.builtin.copy
+ dnf                            ansible.builtin.dnf
+ replace any data in file       ansible.builtin.replace
+
  register                       taking the output from any command executed and storing in it.
  dynamically pass variables     ansible.builtin.set_fact
  conditions                     when 
