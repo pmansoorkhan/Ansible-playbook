@@ -7,6 +7,7 @@
  any service related            ansible.builtin.service
  shell module                   ansible.builtin.shell 
  command module                 ansible.builtin.command
+ user  related tasks            ansible.builtin.user
  register                       taking the output from any command executed and storing in it.
  dynamically pass variables     ansible.builtin.set_fact
  conditions                     when 
