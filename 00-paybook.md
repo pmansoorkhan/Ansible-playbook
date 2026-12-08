@@ -11,7 +11,7 @@
  copy any data                  ansible.builtin.copy
  dnf                            ansible.builtin.dnf
  replace any data in file       ansible.builtin.replace
-
+ create directory               ansible.builtin.file
  register                       taking the output from any command executed and storing in it.
  dynamically pass variables     ansible.builtin.set_fact
  conditions                     when 
